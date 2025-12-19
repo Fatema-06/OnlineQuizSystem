@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1765872721976,
+    "quizId": 2,
+    "quizTitle": "Science Quiz",
+    "score": 0,
+    "totalQuestions": 2,
+    "percentage": 0,
+    "submittedAt": "2025-12-16T08:12:01.976Z"
+  },
+  {
+    "id": 1765872757321,
+    "quizId": 1,
+    "quizTitle": "General Knowledge",
+    "score": 0,
+    "totalQuestions": 5,
+    "percentage": 0,
+    "submittedAt": "2025-12-16T08:12:37.321Z"
+  },
+  {
+    "id": 1765874090987,
+    "quizId": 2,
+    "quizTitle": "Science Quiz",
+    "score": 0,
+    "totalQuestions": 2,
+    "percentage": 0,
+    "submittedAt": "2025-12-16T08:34:50.987Z"
+  },
+  {
+    "id": 1765877211481,
+    "quizId": 2,
+    "quizTitle": "Science Quiz",
+    "score": 1,
+    "totalQuestions": 2,
+    "percentage": 50,
+    "submittedAt": "2025-12-16T09:26:51.481Z"
+  }
+]

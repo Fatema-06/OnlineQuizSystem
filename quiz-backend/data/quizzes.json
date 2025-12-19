@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "General Knowledge",
+    "description": "Test your general knowledge with these 5 questions",
+    "category": "general",
+    "timeLimit": 5,
+    "passingScore": 60,
+    "questions": [
+      {
+        "question": "What is the capital of France?",
+        "options": ["London", "Berlin", "Paris", "Madrid"],
+        "correctAnswer": 2,
+        "hint": "It's known as the City of Light"
+      },
+      {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "correctAnswer": 1,
+        "hint": "It's the fourth planet from the Sun"
+      },
+      {
+        "question": "What is the largest mammal in the world?",
+        "options": ["Elephant", "Blue Whale", "Giraffe", "Polar Bear"],
+        "correctAnswer": 1,
+        "hint": "It lives in the ocean"
+      },
+      {
+        "question": "Which element has the chemical symbol 'O'?",
+        "options": ["Gold", "Oxygen", "Osmium", "Oganesson"],
+        "correctAnswer": 1,
+        "hint": "It's essential for breathing"
+      },
+      {
+        "question": "Who painted the Mona Lisa?",
+        "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Michelangelo"],
+        "correctAnswer": 2,
+        "hint": "He was also an inventor"
+      }
+    ],
+    "createdAt": "2024-01-01T10:00:00.000Z",
+    "updatedAt": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Science Quiz",
+    "description": "Test your science knowledge",
+    "category": "science",
+    "timeLimit": 3,
+    "passingScore": 70,
+    "questions": [
+      {
+        "question": "What is the chemical formula for water?",
+        "options": ["H2O", "CO2", "NaCl", "O2"],
+        "correctAnswer": 0,
+        "hint": "It contains two hydrogen atoms"
+      },
+      {
+        "question": "Which gas do plants absorb from the atmosphere?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+        "correctAnswer": 1,
+        "hint": "It's what we exhale"
+      }
+    ],
+    "createdAt": "2024-01-02T10:00:00.000Z",
+    "updatedAt": "2024-01-02T10:00:00.000Z"
+  }
+]
